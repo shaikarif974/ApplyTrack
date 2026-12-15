@@ -1,0 +1,29 @@
+{
+  "name": "applytrack",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "start": "node --env-file-if-exists=.env server/start.js",
+    "dev": "npm run build && npm start",
+    "test": "node --test tests/api.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "lucide-react": "^0.511.0",
+    "mongoose": "^9.13.5",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "mongodb-memory-server-core": "^12.0.0",
+    "prettier": "^3.5.3",
+    "supertest": "^7.1.1",
+    "vite": "^8.4.4"
+  }
+}
